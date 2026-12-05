@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+files/
+*.parquet
+gaps*.json
+*.json.part
+*.lock
+*.log
