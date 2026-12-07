@@ -1,0 +1,3 @@
+confluent-kafka>=2.5
+bitquery-pb2-kafka-package>=0.2.36
+protobuf>=5

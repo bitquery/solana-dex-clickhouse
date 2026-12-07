@@ -53,6 +53,10 @@ python3 verify.py --since 2026-12-04T14:00:00Z --before 2026-12-04T15:30:00Z --t
 
 For the whole market, leave out `--tokens`. Read the cost section first.
 
+## Kafka instead of the WebSocket stream
+
+With Bitquery Kafka credentials you can load the whole market without a subscription: see [kafka/README.md](kafka/README.md). It holds a consumer for `trading.trades` and `solana.dextrades.proto`, a check against the API, and the SQL for the ClickHouse Kafka engine.
+
 ## What each script does
 
 ### backfill.py
